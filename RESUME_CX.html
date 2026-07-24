@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gaston Alejandro Trivi — CV</title>
+  <style>
+    :root {
+      --ink: #1a1f24;
+      --muted: #4a5560;
+      --rule: #c5ccd3;
+      --accent: #0d4f6b;
+      --page: #f7f5f1;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      color: var(--ink);
+      background: #e8e4dc;
+      line-height: 1.45;
+      font-size: 10.5pt;
+    }
+
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 16px auto;
+      padding: 14mm 16mm 12mm;
+      background: var(--page);
+      box-shadow: 0 2px 16px rgba(0,0,0,.12);
+    }
+
+    header {
+      border-bottom: 2.5px solid var(--accent);
+      padding-bottom: 10px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 22pt;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: var(--accent);
+      line-height: 1.15;
+    }
+
+    .title {
+      font-size: 11pt;
+      font-weight: 600;
+      color: var(--ink);
+      margin-top: 4px;
+    }
+
+    .contact {
+      margin-top: 6px;
+      font-size: 9pt;
+      color: var(--muted);
+    }
+
+    .contact a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 11pt;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 3px;
+      margin: 13px 0 8px;
+    }
+
+    .summary {
+      color: var(--ink);
+      text-align: justify;
+    }
+
+    .job { margin-bottom: 10px; }
+
+    .job-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .job-role {
+      font-weight: 700;
+      font-size: 10.5pt;
+    }
+
+    .job-co {
+      font-weight: 400;
+      color: var(--muted);
+    }
+
+    .job-dates {
+      font-size: 9pt;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    ul {
+      margin: 4px 0 0 1.1em;
+      padding: 0;
+    }
+
+    li {
+      margin-bottom: 3px;
+      padding-left: 2px;
+    }
+
+    .certs li, .edu p { margin-bottom: 4px; }
+
+    .edu-degree { font-weight: 700; }
+    .edu-meta { color: var(--muted); font-size: 9.5pt; }
+
+    .skills-grid {
+      display: grid;
+      gap: 5px;
+    }
+
+    .skill-row {
+      display: grid;
+      grid-template-columns: 11.5em 1fr;
+      gap: 8px;
+    }
+
+    .skill-label {
+      font-weight: 700;
+      font-size: 9.5pt;
+      color: var(--accent);
+    }
+
+    .skill-val { font-size: 9.5pt; }
+
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      padding: 10px;
+      background: rgba(26, 31, 36, 0.92);
+    }
+
+    .toolbar button {
+      font: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 18px;
+      border: 0;
+      border-radius: 4px;
+      cursor: pointer;
+      background: #fff;
+      color: var(--ink);
+    }
+
+    .toolbar button:hover { background: #dce8ee; }
+
+    @media print {
+      body { background: none; }
+      .toolbar { display: none; }
+      .page {
+        width: auto;
+        min-height: auto;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+        background: #fff;
+      }
+      a { color: inherit; text-decoration: none; }
+      @page { margin: 12mm 14mm; size: A4; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <button type="button" onclick="window.print()">Print / Save as PDF</button>
+  </div>
+
+  <article class="page">
+    <header>
+      <h1>Gaston Alejandro Trivi</h1>
+      <p class="title">Certified Medical Interpreter (EN/ES) &amp; Customer Support Specialist</p>
+      <p class="contact">
+        Vicente Lopez, Buenos Aires, Argentina
+        &nbsp;|&nbsp; <a href="mailto:Edevtrivi@zengasoft.com">Edevtrivi@zengasoft.com</a>
+        &nbsp;|&nbsp; (11) 5619-9363
+        &nbsp;|&nbsp; <a href="https://linkedin.com/in/gatrivi">linkedin.com/in/gatrivi</a>
+      </p>
+    </header>
+
+    <section>
+      <h2>Professional Summary</h2>
+      <p class="summary">
+        C2-level bilingual interpreter and customer support specialist with 93,500+ minutes of specialized remote video/audio interpretation and 3+ years of experience in high-volume customer service, billing, and technical support for multinational clients (Intel, Time Warner Cable, Sprint). Certified in BIP/MTC Medical Training Curriculum with proven endurance for 8-hour continuous interpretation sessions and high-stakes corporate communication.
+      </p>
+    </section>
+
+    <section>
+      <h2>Work Experience</h2>
+
+      <div class="job">
+        <div class="job-head">
+          <p class="job-role">Medical Interpreter <span class="job-co">| KonnectCX (Remote)</span></p>
+          <p class="job-dates">Mar 2025 – Present</p>
+        </div>
+        <ul>
+          <li>Delivered 93,500+ minutes of real-time, consecutive/simultaneous medical interpretation across 1,800+ clinical sessions in high-pressure healthcare settings.</li>
+          <li>Managed critical scenarios: births, dementia care, psychiatric emergencies (including patient elopement post-overdose), correctional facility medical consultations, and IEP/educational meetings.</li>
+          <li>Sustained back-to-back interpretation (8 hrs/day, 5 days/week) with 100% schedule adherence while strictly maintaining HIPAA compliance.</li>
+          <li>Resolved technical barriers: managed poor audio and connectivity issues in real time while maintaining broadcast-quality telehealth presence.</li>
+          <li>Facilitated specialized consultations: speech/hearing disorders, pediatrics, geriatrics, and teacher-parent conferences.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <p class="job-role">Interpreter &amp; Client Communication Assistant <span class="job-co">| Quevedo &amp; Asociados</span></p>
+          <p class="job-dates">Jun 2020 – Apr 2022</p>
+        </div>
+        <ul>
+          <li>Delivered real-time interpretation for external clients during executive meetings, business communications, and legal/corporate negotiations.</li>
+          <li>Translated and handled critical business correspondence across email and official channels, ensuring precision, clarity, and professional tone.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <p class="job-role">Customer Experience &amp; Technical Support Specialist <span class="job-co">| TeleTech (Buenos Aires)</span></p>
+          <p class="job-dates">Apr 2016 – Mar 2018</p>
+        </div>
+        <ul>
+          <li>Provided comprehensive bilingual customer service, billing, and Tier-1 technical support for Time Warner Cable (Los Angeles region), covering home internet, cable TV, and VoIP phone services.</li>
+          <li>Diagnosed complex technical issues, resolved billing disputes, processed payments, and educated users on equipment features with a strong focus on First-Contact Resolution (FCR).</li>
+          <li>Delivered bilingual customer service and sales support for Sprint and Nextel mobile accounts.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <p class="job-role">Corporate Support Associate – Intel Account <span class="job-co">| IBM (Martínez)</span></p>
+          <p class="job-dates">Dec 2014 – Apr 2016</p>
+        </div>
+        <ul>
+          <li>Provided specialized global customer support and system troubleshooting for Intel Corporation’s Expense Reimbursement System (ERS), assisting executives and field personnel worldwide.</li>
+          <li>Managed complex reimbursement claims, policy verification, and receipt exception requests under high-stakes corporate compliance standards (e.g., coordinating policy exceptions for offshore/remote field staff).</li>
+          <li>Assisted with backend corporate administrative services and internal document-sharing platforms to streamline auditing workflows.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Certifications &amp; Training</h2>
+      <ul class="certs">
+        <li>Certified Healthcare Interpreter (Level 3+ Professional Performance) | Martti by 9PHealth | Mar 2025</li>
+        <li>80-hr Medical Interpreter Certification (BIP + MTC Curriculum) | Equiti &amp; Martti | Mar 2025</li>
+        <li>C2 English Proficiency (Cambridge ICE) | Cambridge UK | 2006</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="edu">
+        <p class="edu-degree">Bachelor of Narrative Studies (In Progress)</p>
+        <p class="edu-meta">Universidad de Buenos Aires (UBA) | 2020 – Present</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Specialized Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-row">
+          <span class="skill-label">Medical &amp; Clinical</span>
+          <span class="skill-val">Obstetrics, Geriatrics (Dementia/Alzheimer's), Psychiatry, Pediatrics, Emergency Medicine, Correctional Medicine</span>
+        </div>
+        <div class="skill-row">
+          <span class="skill-label">Customer Support</span>
+          <span class="skill-val">High-Volume Call Handling, Billing &amp; Claims, Tier-1 Tech Support, FCR, Executive Corporate Relations</span>
+        </div>
+        <div class="skill-row">
+          <span class="skill-label">Technical</span>
+          <span class="skill-val">Martti Platform, ERS, Audio Troubleshooting, HIPAA Compliance, Remote Session Optimization</span>
+        </div>
+        <div class="skill-row">
+          <span class="skill-label">Core Competencies</span>
+          <span class="skill-val">Crisis Intervention, Patient Advocacy, Cultural Mediation, Simultaneous/Consecutive Interpretation</span>
+        </div>
+        <div class="skill-row">
+          <span class="skill-label">Languages</span>
+          <span class="skill-val">Native Spanish, C2 English (ILR Level 5 Equivalent)</span>
+        </div>
+      </div>
+    </section>
+  </article>
+</body>
+</html>
